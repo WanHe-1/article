@@ -5,7 +5,7 @@
 
 
 
-### 1.HCI MemTest, RunMemtestPro
+## 1.HCI MemTest, RunMemtestPro
 
 HCI MemTest恐怕是世界上用户最多的内存测试软件
 
@@ -17,14 +17,14 @@ HCI MemTest恐怕是世界上用户最多的内存测试软件
 
 它的免费版本需要手动多开（Free版有2GB限制），于是有国人针对的做了MEMTEST多开器《RunMemtest PRO》
 
-HCI MemTest适合作为***==内存稳定性、兼容性测试工具==***，特别适合用于***<u>==验证内存超频稳定性==</u>***
+HCI MemTest适合作为==内存稳定性、兼容性测试工具==，特别适合用于<u>==验证内存超频稳定性==</u>
 
 HCI MemTest是大多数电商PC售后客服的标配工具（因为客户操作起来简单，无需做启动盘）。根据经验，测试到100％可诊断出明显的内存故障；检测间歇性暗病的测试率要达到400％。此工具可以测试出百分之九十以上的故障条。注意：在云更新无盘环境下，因为部分内存作回写缓存，应用层不可访问，HCI MemTest存在误报的现象
 
 
 
 
-### 2.MENTEST64
+## 2.MENTEST64
 
 它是鼎鼎大名的GPU-Z团队开发，同样是免费的，可以下载到汉化版。支持随机数据测试、移动数据测试、位模式测试
 
@@ -62,7 +62,7 @@ HCI MemTest是大多数电商PC售后客服的标配工具（因为客户操作�
 
 
 
-### 3.《MEMTEST86》与《MEMTEST86+》
+## 3.《MEMTEST86》与《MEMTEST86+》
 
 MemTest86最初由Chris Brady（克里斯·布雷迪）开发，于1994年首次发布。但是，所使用的某些测试算法可以追溯到1981年，MemTest86最初是作为免费开源（GPL）软件发布的。后来在3.0版停止更新了两年，为了支持新的硬件，Samuel Demeulemeester在Memtest86的基础上开发了Memtest86+，命名很不幸，因为它导致了现在用户认知的混乱。
 
@@ -86,7 +86,7 @@ PassMark MEMTEST86内存测试算法经过二十余年的不断完善，可以�
 
 
 
-### 4.AMT test
+## 4.AMT test
 
 AMT64全称64-Bits Advanced Module Test program，
 是专为工厂及内存条商家开发的**硬件测试卡**，**适合内存条加工厂**及内存条零售市场商家使用。AMT64MP是在AMT64基础上的升级产品，**支持多核心处理器**，以加快检测速度。可以==<u>**将故障定位到具体颗粒**</u>==（需要特定主板的支持，比如B75\B85\Z170），一般作为维修工具。从测试项目上看，它<u>借鉴了MEMTEST86、MEMTEST86+、RST的某些算法</u>，测试项目16个，应该具有**较高的精度和测试速度**。在200系、300系主板上虽然不支持坏颗粒定位，但同样能够进行**错误扫描**。同样***不支持UEFI启动***，需要***<u>开启CSM方能启动</u>***。最新的产品名为AMT128，可支持在B360、Z370主板下定位坏颗粒
@@ -106,7 +106,7 @@ AMT64全称64-Bits Advanced Module Test program，
 
 
 在接触软件中amt为开机便测试 但mentest为
-### 5.AMT64和AMT128
+## 5.AMT64和AMT128
 
 
 
@@ -120,7 +120,7 @@ AMT64全称64-Bits Advanced Module Test program
 
 
 
-### 6.System  Memory Test, SMTest
+## 6.System  Memory Test, SMTest
 
 针对服务器内存条RDIMM测试的专业测试维修软件，可以给出报错地址对应的行列地址。
 
@@ -129,7 +129,6 @@ AMT64全称64-Bits Advanced Module Test program
 <div align="center">
   <img src="./smtest/okn test test.png" alt="okn test" width="850">
 </div>
-
 
 
 
