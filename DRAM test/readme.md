@@ -109,4 +109,15 @@ AMT64 全称 64-Bits Advanced Module Test program
 
 <div align="center">
   <img src="./smtest/okn test test.png" alt="okn test" width="850">
+  <img src="./smtest/smt.png" alt="okn test" width="850">
 </div>
+
+
+
+
+
+
+
+
+
+
